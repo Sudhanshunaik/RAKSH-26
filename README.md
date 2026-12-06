@@ -65,5 +65,6 @@ An innovative, secure, and remote-controllable IoT-based smart door lock system 
 - **Battery Optimization:** Deep sleep modes for extended battery life.
 
 ## 🤝 Contributors
-
+- **Sudhanshu Naik** ([@Sudhanshunaik](https://github.com/Sudhanshunaik))
+- **Arjit Pai** ([@Arjit-Pai](https://github.com/Arjit-Pai)) — Collaborator & Developer
 
